@@ -2,7 +2,7 @@ return {
 	'nvim-treesitter/nvim-treesitter',
 	config = function()
 		require('nvim-treesitter').setup {
-  			require('nvim-treesitter').install { 'zig', "c", "lua", "rust", "ruby", "vim", "html", "java", "cpp", "verilog", "latex", "markdown", "markdown_inline", "yaml", "javascript","typescript" },
+  			require('nvim-treesitter').install { 'zig', "c", "lua", "rust", "ruby", "vim", "html", "java", "cpp", "systemverilog", "latex", "markdown", "markdown_inline", "yaml", "javascript","typescript" },
 		}
 		vim.api.nvim_create_autocmd(
 			'FileType', {

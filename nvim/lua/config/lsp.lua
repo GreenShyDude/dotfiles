@@ -1,11 +1,4 @@
 vim.lsp.config( 
-	"c_ls",
-	{
-		cmd = {'clangd'},
-		filetype = {'c', 'cpp'}
-	} 
-)
-vim.lsp.config( 
 	"rust_ls",
 	{
 		cmd = {'rust-analyzer'},

@@ -1,6 +1,6 @@
 require("config.lazy")
 require("config.lsp")
-
+vim.wo.number = true
 vim.cmd[[colorscheme catppuccin-frappe]]
 
 local builtin = require('telescope.builtin')

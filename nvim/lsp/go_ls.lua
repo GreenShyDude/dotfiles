@@ -1,4 +1,5 @@
 return {
-	cmd = {'go-language-server'},
-	filetypes = {'go'}
+	cmd = {'gopls'},
+	filetypes = {'go'},
+	root_marker = {'.git'}
 }
